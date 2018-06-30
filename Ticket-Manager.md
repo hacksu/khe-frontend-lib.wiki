@@ -18,7 +18,7 @@ var name = "Test Boy"
 wrapper.submitTicket(subject, body, email, name).then(function() {
   console.log("Ticket submitted successfully!
 }).catch(function(err) {
-  console.log("Error submitting ticket: ", err);
+  console.error("Error submitting ticket: ", err);
 });
 
 ```
