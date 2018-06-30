@@ -18,6 +18,8 @@ export class Sponsor {
 
 ### Practical example
 
+This uses the wrapper object that we explained on the (homepage of this wiki)[https://github.com/hacksu/khe-frontend-lib/wiki]
+
 ```
 wrapper.getSponsors(function(data) {
   console.log("This code will run after it fetches all the sponsors!");
