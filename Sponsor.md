@@ -2,7 +2,7 @@ Given an ApiWrapper object wrapper, the sponsor info can be accessed using wrapp
 
 ### Get Sponsors
 ```
-getSponsors() => Promise<Sponsor[]>
+// getSponsors() => Promise<Sponsor[]>
 ```
 
 Where a Sponsor is defined as:
@@ -15,3 +15,11 @@ export class Sponsor {
     imgUrl: string;
 }
 ```
+
+### Practical example
+
+```
+wrapper.getSponsors(function(data) {
+  console.log("This code will run after it fetches all the sponsors!");
+  console.log("We can see all the sponsors here: ", data);
+}
