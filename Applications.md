@@ -1,23 +1,23 @@
-Get the application for the logged in user
-`
+Get the application for the logged in user <br>
+```
 // this returns a Promise<Application>
 wrapper.applicationManager.getApplication()
-`
+```
 
-// You are also able to specifiy a different user application
-`
+You are also able to specifiy a different user application
+```
 wrapper.applicationManager.getApplication(otherUser: User)
-`
+```
 
-// Saving the current user's application
-`
+Saving the current user's application
+```
 let app = ... //the application from the previous steps
 wrapper.applicationManager.saveApplication(app)
-`
+```
 
-// You can also specify the user of the application you want to save
-`
+You can also specify the user of the application you want to save
+```
 let app = ... // application from above
 let user = ... // another user
 wrapper.applicationManager.saveApplication(app, user)
-`
+```
