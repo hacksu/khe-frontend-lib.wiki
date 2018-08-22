@@ -1,3 +1,9 @@
+### Common Errors
+If there are error from the server, it is likely that one or more required parameters are null or invalid.
+See the error message for more information.
+
+
+### Methods
 Get the application for the logged in user <br>
 ```
 // this returns a Promise<Application>
